@@ -33,36 +33,23 @@
   <link rel="stylesheet" href="style.css">
 </head>
 
-
 <body>
 
-  <!-- ==================================================
-       BACKGROUND
-  =================================================== -->
-
   <div class="background" aria-hidden="true">
-
     <div class="sun"></div>
 
     <div class="cloud cloud-1"></div>
     <div class="cloud cloud-2"></div>
     <div class="cloud cloud-3"></div>
-
     <div class="background-heart heart-1">♡</div>
     <div class="background-heart heart-2">♡</div>
     <div class="background-heart heart-3">♡</div>
     <div class="background-heart heart-4">♡</div>
-
     <div class="sparkle sparkle-1">✦</div>
     <div class="sparkle sparkle-2">✧</div>
     <div class="sparkle sparkle-3">✦</div>
 
   </div>
-
-
-  <!-- ==================================================
-       MUSIC
-  =================================================== -->
 
   <audio
     id="song"
@@ -77,346 +64,222 @@
     aria-label="Toggle music"
     aria-pressed="false"
   >
-
     <span class="music-icon">♫</span>
-
     <span class="music-info">
       <strong>Love Is</strong>
       <small>The Ridleys</small>
     </span>
-
     <span class="equalizer">
       <i></i>
       <i></i>
       <i></i>
       <i></i>
     </span>
-
   </button>
-
-
-  <!-- ==================================================
-       APP
-  =================================================== -->
-
   <main class="app">
-
-
-    <!-- ==================================================
-         PAGE 1 — LETTER
-    =================================================== -->
-
     <section
       id="letterPage"
       class="page active"
       aria-hidden="false"
     >
-
       <div class="card letter-card">
-
         <p class="eyebrow">
           A LITTLE SOMETHING FOR YOU
         </p>
-
         <div class="title-heart">
           ♡
         </div>
-
         <h1>
           Hi, Carmina.
         </h1>
-
         <p class="intro-text">
           I made something for you.
         </p>
-
         <p class="intro-note">
           It's a little embarrassing...
           <br>
           but I made it anyway.
         </p>
-
-
-        <!-- Letter -->
-
         <article
           id="letter"
           class="letter"
         >
-
           <div class="tape tape-left"></div>
           <div class="tape tape-right"></div>
-
           <div class="letter-content">
-
             <p class="letter-label">
               a tiny letter ♡
             </p>
-
             <div class="letter-divider"></div>
-
             <p class="greeting">
               Hello, Carmina &lt;3
             </p>
-
             <p>
               Pagpasensyahan mo na tong kabaliwan ko
               HAHAHA. I could've just asked you normally,
               pero naisip ko...
               bakit hindi ko gawing mas memorable?
             </p>
-
             <p>
               I really appreciate every time you make
               time for me. Kahit busy ka, kahit sandali
               lang, those little moments with you mean
               more to me than I probably say.
             </p>
-
             <p>
               And honestly...
             </p>
-
             <p class="handwritten">
               I like spending time with you.
             </p>
-
             <p>
               Yung simpleng kwentuhan, tawanan,
               kahit wala naman tayong ginagawa masyado.
               Somehow, those are the moments I end up
               remembering.
             </p>
-
             <p>
               Kaya naisip ko...
             </p>
-
             <p class="handwritten">
               Pwede bang coffee ulit?
             </p>
-
             <p>
               This time, ikaw ang pumili ng araw.
               Ako na bahala sa coffee. ☕
             </p>
-
             <p class="soft-text">
               No pressure, promise.
               I just really want to see you again. ♡
             </p>
-
             <p class="signature">
               — Jay ♡
             </p>
-
           </div>
-
         </article>
-
-
-        <!-- Letter button -->
-
         <button
           id="letterButton"
           class="primary-button"
           type="button"
         >
-
           <span class="button-icon">♡</span>
-
           <span id="letterButtonText">
             Buksan mo
           </span>
-
           <span id="letterButtonArrow">
             →
           </span>
-
         </button>
-
-
         <p
           id="letterHint"
           class="hint"
         >
           Promise, mabilis lang. :)
         </p>
-
       </div>
-
     </section>
-
-
-
-    <!-- ==================================================
-         PAGE 2 — DATE
-    =================================================== -->
-
     <section
       id="datePage"
       class="page"
       aria-hidden="true"
     >
-
       <div class="card date-card">
-
         <p class="eyebrow">
           ONE LITTLE QUESTION
         </p>
-
         <h2>
           Mimz...
         </h2>
-
         <p class="big-question">
           Pwede bang coffee ulit?
         </p>
-
-
-        <!-- Coffee illustration -->
-
         <div class="coffee">
-
           <div class="steam steam-1"></div>
           <div class="steam steam-2"></div>
-
           <div class="cup">
             <div class="coffee"></div>
           </div>
-
           <div class="cup-handle"></div>
-
         </div>
-
-
         <p class="date-description">
           I'd really like to see you again.
           <br>
           Ikaw na pumili ng araw at oras.
         </p>
-
-
-        <!-- Memory -->
-
         <div class="memory">
-
           <div class="memory-tape"></div>
-
           <div class="memory-photo">
-
             <img
               id="memoryImage"
               src="photo.jpg"
               alt="A little memory"
             >
-
             <div
               id="memoryFallback"
               class="memory-fallback"
             >
               ♡
             </div>
-
           </div>
-
           <p>
             maybe another memory soon? ♡
           </p>
-
         </div>
-
-
-        <!-- Date -->
-
         <div class="selection">
-
           <div class="selection-icon">
             ♡
           </div>
-
           <div class="selection-label">
-
             <strong>
               Pick a day
             </strong>
-
             <small>
               kailan ka free?
             </small>
-
           </div>
-
           <input
             id="dateInput"
             type="date"
           >
-
         </div>
-
-
-        <!-- Time -->
-
         <div class="selection">
-
           <div class="selection-icon">
             ☕
           </div>
-
           <div class="selection-label">
-
             <strong>
               Pick a time
             </strong>
-
             <small>
               I'll make it work
             </small>
-
           </div>
-
           <input
             id="timeInput"
             type="time"
           >
-
         </div>
-
-
-        <!-- Live preview -->
-
         <div
           id="datePreview"
           class="date-preview"
         >
-
           <span>
             OUR LITTLE PLAN
           </span>
-
           <strong id="previewDate">
             Choose a day ♡
           </strong>
-
           <small id="previewTime">
             Choose a time ☕
           </small>
-
         </div>
-
-
         <p
           id="selectionMessage"
           class="selection-message"
         >
           Your move. 👀
         </p>
-
-
-        <!-- Choices -->
-
         <div class="choices">
-
           <button
             id="yesButton"
             class="yes-button"
@@ -432,55 +295,35 @@
           >
             Hmm... 👀
           </button>
-
         </div>
-
-
         <p class="no-pressure">
           walang pressure, promise HAHAHA
         </p>
-
       </div>
-
     </section>
-
-
-
-    <!-- ==================================================
-         PAGE 3 — WAIT
-    =================================================== -->
-
     <section
       id="waitPage"
       class="page"
       aria-hidden="true"
     >
-
       <div class="wait-content">
-
         <div class="wait-heart">
           ♡
         </div>
-
         <p>
           WAIT...
         </p>
-
         <h2>
           You actually<br>
           said yes?
         </h2>
-
         <div class="typing">
-
           <span>
             HAHAHA
           </span>
-
           <i></i>
           <i></i>
           <i></i>
-
         </div>
 
         <p class="wait-message">
@@ -488,127 +331,73 @@
           <br>
           I'm really happy right now. ♡
         </p>
-
       </div>
-
     </section>
-
-
-
-    <!-- ==================================================
-         PAGE 4 — CONFIRMATION
-    =================================================== -->
-
     <section
       id="confirmationPage"
       class="page"
       aria-hidden="true"
     >
-
       <div class="card confirmation-card">
-
-
-        <!-- Celebration -->
-
         <div class="celebration">
-
           <span class="celebration-heart c-heart-1">
             ♡
           </span>
-
           <span class="celebration-heart c-heart-2">
             ♡
           </span>
-
           <span class="celebration-heart c-heart-3">
             ♡
           </span>
-
           <div class="final-cup">
-
             <div class="final-steam"></div>
             <div class="final-steam second"></div>
-
             ☕
           </div>
-
         </div>
-
-
         <p class="eyebrow">
           IT'S HAPPENING ♡
         </p>
-
-
         <h2>
           You said yes.
         </h2>
-
-
         <p class="confirmation-text">
           And somehow...
           <br>
           that made my day.
         </p>
-
-
         <div class="divider">
-
           <span></span>
           <b>♡</b>
           <span></span>
-
         </div>
-
-
-        <!-- Selected date -->
-
         <div class="confirmed-details">
-
           <div>
-
             <small>
               DATE
             </small>
-
             <strong id="confirmedDate">
               —
             </strong>
-
           </div>
-
           <div>
-
             <small>
               TIME
             </small>
-
             <strong id="confirmedTime">
               —
             </strong>
-
           </div>
-
         </div>
-
-
         <p class="date-result">
           It's a date. ☕
         </p>
-
-
         <p class="see-you">
           See you soon, Carmina. ♡
         </p>
-
-
         <p class="pickup">
           And yes... susunduin kita HAHAHA.
         </p>
-
-
-        <!-- Calendar -->
-
         <button
           id="calendarButton"
           class="calendar-button"
@@ -617,10 +406,6 @@
           <span>+</span>
           Add to Google Calendar
         </button>
-
-
-        <!-- Secret -->
-
         <button
           id="secretButton"
           class="secret-button"
@@ -629,60 +414,41 @@
         >
           ♡
         </button>
-
-
         <div
           id="secretMessage"
           class="secret-message"
         >
-
           <strong>
             Secret message unlocked 👀
           </strong>
-
           <p>
             Okay, this part wasn't supposed
             to be here HAHAHA.
           </p>
-
           <p>
             I don't really know how to say this
             without making things awkward...
           </p>
-
           <p>
             But I genuinely enjoy having you around.
           </p>
-
           <p>
             And every time we get to spend time
             together, I end up wishing we had
             a little more time.
           </p>
-
           <strong>
             So... I'm really glad you said yes. ♡
           </strong>
-
         </div>
-
       </div>
-
     </section>
-
   </main>
-
-
-  <!-- Flying hearts -->
-
   <div
     id="heartContainer"
     class="heart-container"
     aria-hidden="true"
   ></div>
-
-
   <script src="script.js"></script>
-
 </body>
 </html>
