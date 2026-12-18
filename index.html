@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#21152f">\n<meta name="description" content="A little romantic Christmas keepsake, made with love for Loveey.">
+<title>Merry Christmas Loveeeey ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="starfield" id="starfield" aria-hidden="true"></div>
+<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+<header class="topbar">
+  <a class="logo" href="#" aria-label="Home"><span class="logo-mark">✦</span> Mistletoe</a>
+  <div class="top-actions">
+    <span class="season-tag">NORTH POLE · LOVE DIVISION</span><span class="kuromi-badge">KUROMI × POTATO ♡</span>
+    <div class="music-widget" id="musicWidget"><canvas id="musicVisualizer" aria-hidden="true"></canvas><button class="music-btn" id="musicBtn" type="button" aria-label="Play or pause Christmas music"><span class="music-note">♫</span><b id="musicLabel">Music</b></button></div>
+  </div>
+</header>
+<audio id="bgMusic" src="Mistletoe.mp3" preload="auto" loop></audio>
+
+<main class="stage">
+  <div class="progress"><div class="progress-fill" id="progressFill"></div></div>
+  <div class="page-count"><span id="pageNumber">01</span><i>/</i>14</div>
+
+  <section class="screen active" data-page="0" aria-label="Welcome">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="kicker"><span class="spark">✧</span> I HOPE YOU LIKE IT <span class="spark">✧</span></p>
+        <p class="overline">TO: MY FAVORITE HUMAN</p>
+        <h1>Merry Christmas<br><em>Loveeeey</em><span class="heart">♡</span></h1>
+        <p class="lead">A little corner of the internet made just for you — filled with our story, my favorite memories, and all the love I sometimes can't fit into a message.</p>
+        <button class="main-btn next-btn">Open your present <span>↗</span></button>
+        <p class="hand">P.S. Don't judge my pagiging malandi. HAHAHA.</p>
+      </div>
+      <div class="hero-art">
+        <div class="moon">☾</div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="mascot-scene kuromi-scene">
+          <img class="kuromi-hero" src="kuromi-christmas.png" alt="Kuromi in a festive Christmas outfit holding a present">
+          <span class="kuromi-orbit-note">naughty<br>but nice ♡</span>
+        </div>
+        <span class="float-deco deco-a">♡</span><span class="float-deco deco-b">✦</span><span class="float-deco deco-c">✧</span>
+        <div class="art-caption">sweet, but a little mischievous ♡</div>
+      </div>
+    </div>
+    <div class="bottom-hint"> I HOPE YOU LIKE IT <span>↓</span></div>
+  </section>
+
+  <section class="screen" data-page="1" aria-label="Christmas letter">
+    <img class="page-kuromi page-kuromi-letter" src="kuromi-christmas.png" alt="Kuromi Christmas sticker"><div class="section-head"><p class="kicker">01 · A NOTE FROM ME</p><h2>A letter wrapped<br>in <em>love.</em></h2><p>Some words deserve their own little page.</p></div>
+    <div class="letter-layout">
+      <article class="letter-paper">
+        <div class="paper-pin">♡</div><div class="paper-meta"><span>DECEMBER 25</span><span>FOR YOUR EYES ONLY</span></div>
+        <p class="script hello">Hello, Loveey! ♡</p>
+        <p>I hope you like this surprise. HAHAHAHA. I know it's just a little something, but I really wanted to make something special for you this Christmas.</p>
+        <p>First of all, I just want to thank the Lord for letting me meet a woman like you. I'm genuinely happy and grateful na ikaw yung taong binentahan ko ng ticket sa concert, because who would've thought na ikaw rin pala yung babaeng mamahalin ko? HAHAHA. If someone told me before na a simple concert ticket would lead me to someone this special, siguro hindi rin ako maniniwala.</p>
+        <p>Mabilis man para sa'yo, I just want you to know that what I feel for you is a fucking genuine kind of love. Hindi ito basta excitement lang or something na nararamdaman ko ngayon tapos mawawala rin bukas. I know there's still so much for us to learn about each other, and I don't expect everything to happen overnight. But one thing I'm sure of is that I genuinely want to know you more, love you better, and continue choosing you every day.</p>
+        <p>Hindi man kita makakasama ngayong Pasko, I'm still very thankful because before Christmas even came, I already received one of the most beautiful blessings I could ever ask for, ikaw. Maybe I won't get to spend Christmas beside you this time, but knowing that I have you in my life is already something that makes this season extra special. I wish I could give you a hug, spend time with you, and remind you in person how much you mean to me.</p>
+        <p>Thank you for coming into my life, Loveey. Thank you for the little things you do, for making time for me, for your lambing, your stories, your smiles, and even those random moments that probably seem ordinary to you but mean so much to me. I hope you know that I appreciate you, even the things you don't notice you're doing. You make me happy in ways I sometimes can't even explain.</p>
+        <p>I also want you to know that you don't have to be perfect around me. You can have your bad days, your quiet moments, your worries, and your imperfections. I want to be someone you can feel comfortable with, someone you can talk to without having to pretend that everything is okay. I want to be your safe place, just as you have become someone so special to me.</p>
+        <p>I may not have everything figured out, and I know I still have a lot to learn, but I want my actions to show you how serious I am about us. I don't just want to say sweet things; I want to make you feel loved through the little things, through my efforts, and through the way I treat you. I want to keep making memories with you, whether it's going on dates, trying new things, having random conversations, or simply being together doing nothing.</p>
+        <p>And hopefully, this won't be the only Christmas letter I'll ever give you. I hope we get to celebrate more Christmases together, make more memories, take more pictures, exchange more gifts, and laugh about all the little things we've experienced along the way.</p>
+        <p>For now, I just want you to enjoy this little surprise. I hope it reminds you that someone is genuinely happy and thankful to have you in his life.</p>
+        <p>Merry Christmas, Loveey! Thank you for being one of the best things that happened to me this year. I prayed for good things, but I never expected that one of them would come in the form of you.</p>
+        <p class="script sign">I love you, and I'm really, really happy that it's you. ♡<br><small>Always yours,<br>Potato ♡</small></p>
+        <figure class="potato-letter-art"><img src="potato-me.png" alt="A cute Christmas potato holding a heart with Kuromi"><figcaption>your little potato, always cheering for you ♡</figcaption></figure>
+        <div class="paper-foot">FOLDED WITH EXTRA LOVE · XOXO</div>
+      </article>
+      <div class="photo-composition">
+        <div class="photo-glow"></div>
+        <figure class="photo-card photo-main"><img src="IMG_1250.jpeg" alt="Our favorite photo"><figcaption>my favorite person ♡</figcaption><span class="photo-stamp">NO. 01</span></figure>
+        <figure class="photo-card photo-small photo-top"><img src="IMG_1085.jpeg" alt="A sweet memory"><figcaption>little moments</figcaption></figure>
+        <figure class="photo-card photo-small photo-bottom"><img src="IMG_1030.jpeg" alt="Another memory"><figcaption>big feelings</figcaption></figure>
+        <figure class="photobooth-strip" aria-label="Our photobooth picture">
+          <div class="strip-title">OUR FIRST PHOTOBOOTH <span>♡</span></div>
+          <img src="IMG_0771.jpeg" alt="Our favorite photobooth picture">
+          <figcaption class="strip-caption">one picture, a thousand feelings ♡</figcaption>
+        </figure>
+        <div class="photo-doodle">♡<br><small>us, in my<br>favorite frames</small></div>
+      </div>
+    </div>
+    <div class="screen-nav"><button class="back-btn prev-btn">← Back</button><button class="main-btn next-btn">Next page <span>→</span></button></div>
+  </section>
+
+  <section class="screen" data-page="2" aria-label="Memory gallery">
+    <img class="page-kuromi page-kuromi-gallery" src="kuromi-christmas.png" alt="Kuromi Christmas sticker"><div class="section-head centered"><p class="kicker">02 · OUR LITTLE GALLERY</p><h2>Moments I want<br>to <em>keep forever.</em></h2><p>Replace these with your own snapshots together.</p></div>
+    <div class="gallery">
+      <figure class="gallery-item g-large"><img src="IMG_1029.jpeg" alt="Memory one"><figcaption><b>01</b><span>the kind of day I replay</span></figcaption></figure>
+      <figure class="gallery-item g-tall"><img src="IMG_1019.jpeg" alt="Memory two"><figcaption><b>02</b><span>your smile, always</span></figcaption></figure>
+      <figure class="gallery-item g-wide"><img src="IMG_0710.jpeg" alt="Memory three"><figcaption><b>03</b><span>one for the memory book</span></figcaption></figure>
+    </div>
+    <div class="screen-nav"><button class="back-btn prev-btn">← Back</button><button class="main-btn next-btn">Keep going <span>→</span></button></div>
+  </section>
+
+  <section class="screen" data-page="3" aria-label="Christmas gift">
+    <div class="gift-screen">
+      <div class="section-head centered"><p class="kicker">03 · A PRESENT FOR YOU</p><h2>Tap to unwrap<br>your <em>surprise.</em></h2><p>Careful, it's filled with extra lambing. 🤭</p></div>
+      <button class="big-gift" id="giftButton" type="button" aria-label="Open your gift"><span class="gift-shadow"></span><span class="gift-box"></span><span class="gift-lid"></span><span class="gift-ribbon-v"></span><span class="gift-ribbon-h"></span><span class="gift-bow"></span><span class="gift-spark">✦</span></button>
+      <div class="gift-reveal" id="giftReveal"><p class="kicker">A LITTLE PROMISE</p><h3>More memories with you.</h3><p>More time, more hugs, more adventures, and a thousand little reasons to smile. The best part is still ahead—and I hope I get to share it with you.</p><span>♡</span></div>
+    </div>
+    <div class="screen-nav"><button class="back-btn prev-btn">← Back</button><button class="main-btn next-btn">One more thing <span>→</span></button></div>
+  </section>
+
+  <section class="screen" data-page="4" aria-label="Christmas wishes">
+    <img class="page-kuromi page-kuromi-wish" src="kuromi-christmas.png" alt="Kuromi Christmas sticker"><div class="wish-card">
+      <div class="wish-moon">☾</div><div class="wish-stars">✧　✦　♡　✦　✧</div>
+      <p class="kicker">04 · MY CHRISTMAS WISH</p><h2>May your days be<br><em>soft and sparkly.</em></h2>
+      <p>I hope you get the rest you need, the happiness you deserve, and all the little things that make your heart feel at home. Whatever this season brings, I hope you never forget how special you are to me.</p>
+      <p class="script wish-script">You deserve the sweetest kind of magic. ♡</p>
+      <button class="main-btn" id="wishButton" type="button">Send a little wish <span>✧</span></button>
+      <p class="wish-result" id="wishResult" aria-live="polite"></p>
+    </div>
+    <div class="screen-nav"><button class="back-btn prev-btn">← Back</button><button class="main-btn next-btn">Final page <span>→</span></button></div>
+  </section>
+
+
+  <section class="screen" data-page="5" aria-label="Our little story">
+    <div class="section-head centered">
+      <p class="kicker">05 · OUR LITTLE STORY</p>
+      <h2>Little moments,<br><em>big feelings.</em></h2>
+      <p>From one little message to memories I hope we keep making for years.</p>
+    </div>
+    <div class="story-timeline story-cards">
+      <article class="story-stop">
+        <figure class="story-photo"><img src="att.X9cEDDhda2hZav80dT5QrExFb5FPeYsfV9MZOnEm-60.jpeg" alt="A photo from the beginning of our story"></figure>
+        <div class="story-copy"><small>THE BEGINNING</small><h3>It started with selling a ticket. ♡</h3><p>I still remember your message asking if the <em>Silent Sanctuary</em> ticket was still available. At the time, I thought it was just a simple question about a concert. I had no idea that replying to you would lead to late night conversations, little smiles at my phone, and someone who would slowly become so important to me.</p><p class="story-whisper">I was just helping you get a ticket. Somehow, I got something much more precious the chance to know you. ♡</p></div>
+      </article>
+      <article class="story-stop story-reverse">
+        <figure class="story-photo"><img src="IMG_0710.jpeg" alt="A photo from our first date"></figure>
+        <div class="story-copy"><small>OUR FIRST DATE</small><h3>So… am I courting you? 🤍</h3><p>Our first date will always have a special place in my heart. I remember being a nervous, wanting you to feel comfortable, and hoping that the time would pass slowly so I could enjoy every moment with you. I wasn't trying to make everything perfect, I was simply happy that I finally got to spend time with the person I had been looking forward to seeing. And somewhere in that day, you ask me “if i'm courting you?” It wasn't about doing something grand. I say it hesitant kase baka hindi ka maniwala hahaha.</p><p class="story-whisper">And if you ask me again, my answer is still yes. I want to keep pursuing you, properly and sincerely.</p></div>
+      </article>
+      <article class="story-stop">
+        <figure class="story-photo"><img src="IMG_1030.jpeg" alt="A photo representing the memories still ahead"></figure>
+        <div class="story-copy"><small>WHAT'S NEXT</small><h3>More memories with you. ✨</h3><p>I hope this is only the beginning of our little collection. I want more dates, spontaneous food trips, shared playlists, random pictures, long conversations, comfortable silences, and days when we do absolutely nothing but still enjoy being together. I want to learn more about you not just the things that make you smile, but also the little things that make you who you are.</p><p class="story-whisper">We still have so many memories waiting for us. I hope I get to make them with you, one little moment at a time. ♡</p></div>
+      </article>
+    </div>
+    <img class="timeline-kuromi" src="kuromi-christmas.png" alt="Kuromi holding a Christmas present">
+    <div class="screen-nav"><button class="back-btn prev-btn">← Back</button><button class="main-btn next-btn">Next page <span>→</span></button></div>
+  </section>
+
+  <section class="screen" data-page="6" aria-label="Reasons I love you">
+    <div class="reasons-layout">
+      <div class="section-head">
+        <p class="kicker">06 · A LITTLE REMINDER</p>
+        <h2>Reasons why<br><em>it's you.</em></h2>
+        <p>Tap the heart to reveal a reason. ♡</p>
+      </div>
+      <div class="reason-card">
+        <div class="reason-heart" id="reasonHeart">♡</div>
+        <p class="kicker">REASON <span id="reasonIndex">01</span> / 06</p>
+        <h3 id="reasonText">The way you make an ordinary day feel special.</h3>
+        <button class="soft-btn" id="reasonButton" type="button">Another reason ✧</button>
+      </div>
+      <img class="reasons-kuromi" src="kuromi-christmas.png" alt="Kuromi Christmas sticker">
+    </div>
+    <div class="screen-nav"><button class="back-btn prev-btn">← Back</button><button class="main-btn next-btn">Keep going <span>→</span></button></div>
+  </section>
+
+  <section class="screen" data-page="7" aria-label="A cozy Christmas night">
+    <div class="cozy-layout">
+      <div class="cozy-copy">
+        <p class="kicker">07 · CHRISTMAS NIGHT</p>
+        <h2>Stay cozy,<br><em>my favorite.</em></h2>
+        <p>If I could wrap up a feeling and give it to you, it would be the comfort of knowing that you are loved, appreciated, and never alone in the little things.</p>
+        <div class="cozy-note"><span>☾</span><div><b>Tonight's reminder</b><small>Rest well, eat something yummy, and don't forget how precious you are to me.</small></div></div>
+      </div>
+      <div class="cozy-art">
+        <img src="kuromi-christmas.png" alt="Kuromi with a Christmas present">
+        <span class="cozy-star star-one">✦</span><span class="cozy-star star-two">♡</span>
+      </div>
+    </div>
+    <div class="screen-nav"><button class="back-btn prev-btn">← Back</button><button class="main-btn next-btn">One last surprise <span>→</span></button></div>
+  </section>
+
+  <section class="screen" data-page="8" aria-label="A promise for us">
+    <div class="promise-card">
+      <img class="promise-kuromi" src="kuromi-christmas.png" alt="Kuromi Christmas sticker">
+      <p class="kicker">08 · A PROMISE TO REMEMBER</p>
+      <h2>Not just for Christmas,<br><em>but every day.</em></h2>
+      <p>I can't promise every day will be perfect. But I can promise to keep choosing kindness, effort, honesty, and the little ways of showing you that you matter.</p>
+      <p class="script promise-script">Let's keep making our own kind of magic. ♡</p>
+      <button class="main-btn" id="promiseButton" type="button">Seal our little promise <span>♡</span></button>
+      <p class="promise-result" id="promiseResult" aria-live="polite"></p>
+    </div>
+    <div class="screen-nav"><button class="back-btn prev-btn">← Back</button><button class="main-btn next-btn">To the ending <span>→</span></button></div>
+  </section>
+
+
+  <section class="screen romance-screen" data-page="9" aria-label="Little things I adore">
+    <div class="romance-card">
+      <p class="kicker">09 · THE LITTLE THINGS</p>
+      <h2>It's the little things<br><em>that feel like everything.</em></h2>
+      <p class="romance-intro">Not every beautiful thing has to be grand. Sometimes, it's the smallest parts of you that stay with me the longest.</p>
+      <div class="little-things-grid">
+        <article><span>♡</span><h3>Your stories</h3><p>I could listen to you talk about your day for hours.</p></article>
+        <article><span>✧</span><h3>Your smile</h3><p>One smile from you can turn my whole day around.</p></article>
+        <article><span>☾</span><h3>Your presence</h3><p>Even an ordinary moment feels special when you're there.</p></article>
+        <article><span>∞</span><h3>Your lambing</h3><p>Those little sweet moments mean more than you know.</p></article>
+      </div>
+    </div>
+    <div class="screen-nav"><button class="back-btn prev-btn">← Back</button><button class="main-btn next-btn">Next little chapter <span>→</span></button></div>
+  </section>
+
+  <section class="screen romance-screen date-reservation-screen" data-page="10" aria-label="Let's make this memory real">
+    <div class="date-booking-wrap">
+      <div class="date-booking-intro">
+        <p class="kicker">10 · OUR NEXT LITTLE ADVENTURE</p>
+        <div class="date-heart">♡</div>
+        <h2>Let's make<br><em>this memory real.</em></h2>
+        <p class="date-intro-copy">We've made so many lovely memories already. Now, let's plan another one. Pick a day, choose our little adventure, and save a date just for us. No pressure — just something to look forward to. ♡</p>
+        <div class="booking-note"><span>✦</span><div><b>A little date reservation</b><small>Just you, me, and a day to remember.</small></div></div>
+      </div>
+
+      <form class="date-booking-card" id="dateBookingForm">
+        <div class="booking-card-heading"><span>♡</span><div><small>RESERVATION NO. 001</small><h3>Our next date</h3></div><span>♡</span></div>
+        <label class="booking-label" for="dateChoice">1. When are you free, Loveey?</label>
+        <input id="dateChoice" name="date" type="date" required>
+        <div class="booking-two-col">
+          <div><label class="booking-label" for="timeChoice">What time?</label><select id="timeChoice" name="time" required><option value="">Choose a time</option><option>Morning · 9:00 AM</option><option>Lunch · 12:00 PM</option><option>Afternoon · 3:00 PM</option><option>Dinner · 6:00 PM</option><option>Evening · 7:00 PM</option><option>Surprise me ♡</option></select></div>
+          <div><label class="booking-label" for="dateMood">Our date mood</label><select id="dateMood" name="mood" required><option value="">Pick our vibe</option><option>Food trip & cafe hopping ☕</option><option>Movie date & snacks 🍿</option><option>Sunset walk & deep talks 🌅</option><option>Arcade, games & lots of laughs 🎮</option><option>Shopping & little treats 🛍️</option><option>Somewhere new, surprise me ✨</option><option>Anything, as long as it's with you ♡</option></select></div>
+        </div>
+        <label class="booking-label" for="placeChoice">2. Where should we go?</label>
+        <input id="placeChoice" name="place" type="text" maxlength="100" placeholder="A place in mind? Or leave it as a surprise">
+        <label class="booking-label" for="dateNote">3. A little note for me (optional)</label>
+        <textarea id="dateNote" name="note" rows="2" maxlength="240" placeholder="Anything you want us to do, eat, or remember..."></textarea>
+        <button class="main-btn booking-submit" type="submit">Save our date <span>♡</span></button>
+        <p class="booking-footnote">This is our little plan request — we'll confirm the details together. ♡</p>
+        <div class="booking-confirmation" id="bookingConfirmation" aria-live="polite" hidden>
+          <div class="confirmation-sparkle">✦ ♡ ✦</div><p class="kicker">IT'S A DATE… MAYBE? ♡</p><h3>Our next memory is waiting.</h3><p id="bookingSummary"></p>
+          <p class="script confirmation-sign">I can't wait to spend that day with you.</p>
+          <div class="confirmation-actions"><button type="button" class="booking-secondary" id="copyDatePlan">Copy our date plan</button><button type="button" class="booking-secondary" id="calendarDatePlan">Add to my calendar</button></div>
+          <small class="booking-reminder">Saved on this device. Let's confirm together before we head out. ♡</small>
+        </div>
+      </form>
+    </div>
+    <div class="screen-nav"><button class="back-btn prev-btn">← Back</button><button class="main-btn next-btn">Keep reading <span>→</span></button></div>
+  </section>
+
+  <section class="screen romance-screen" data-page="11" aria-label="A note for your hard days">
+    <div class="comfort-card">
+      <div class="comfort-stars">✦　♡　✧</div>
+      <p class="kicker">11 · FOR THE DAYS THAT FEEL HEAVY</p>
+      <h2>On your hard days,<br><em>you still deserve love.</em></h2>
+      <p>If today feels tiring, please take a breath. You don't have to figure everything out at once, and you don't have to pretend to be okay all the time.</p>
+      <p>I'm proud of you for the things you do, including the things nobody else sees. I hope you give yourself the same patience and kindness that you so easily give to other people.</p>
+      <p class="script comfort-sign">You are never a burden for having feelings. ♡</p>
+      <div class="comfort-footer">A gentle reminder from your Potato</div>
+    </div>
+    <div class="screen-nav"><button class="back-btn prev-btn">← Back</button><button class="main-btn next-btn">One more page <span>→</span></button></div>
+  </section>
+
+  <section class="screen romance-screen" data-page="12" aria-label="A little forever">
+    <div class="forever-card">
+      <p class="kicker">12 · A LITTLE FOREVER</p>
+      <div class="forever-orbit"><span>♡</span><i>✦</i><b>✧</b></div>
+      <h2>Not rushing the story.<br><em>Just choosing you.</em></h2>
+      <p>We don't have to know every chapter yet. I just hope we keep showing up, learning each other, laughing together, and choosing to make this something beautiful.</p>
+      <p class="script forever-sign">One day at a time. One memory at a time. You and me. ♡</p>
+      <button class="main-btn" id="foreverButton" type="button">Keep this promise <span>♡</span></button>
+      <p class="forever-result" id="foreverResult" aria-live="polite"></p>
+    </div>
+    <div class="screen-nav"><button class="back-btn prev-btn">← Back</button><button class="main-btn next-btn">The final page <span>→</span></button></div>
+  </section>
+
+  <section class="screen final-screen" data-page="13" aria-label="Final message">
+    <div class="final-frame">
+      <div class="final-ornament">✦ ♡ ✦</div><p class="kicker">END OF THIS LITTLE SURPRISE</p>
+      <h2>Merry Christmas,<br><em>Loveeeey.</em></h2>
+      <p>Thank you for becoming one of the sweetest parts of my life. If I could keep one thing from this year, it would be every little moment that brought me closer to you. Here's to more dates, more laughter, more lambing, and many chapters we haven't written yet.</p>
+      <p class="script final-sign">I love you, Loveey. And I hope I get to keep showing you just how much. ♡</p>
+      <div class="final-snow">❄　✧　❄　♡　❄</div>
+      <button class="main-btn" id="restartButton" type="button">Open it again ↺</button>
+    </div>
+    <div class="screen-nav"><button class="back-btn prev-btn">← Back</button><span class="made-note">MADE WITH LOVE · JUST FOR YOU</span></div>
+  </section>
+</main>
+
+
+<div class="companion-dock" aria-label="Your little companions">
+  <div class="companion-bubble" id="companionBubble" aria-live="polite">Potato is here with you, Loveey. ♡</div>
+  <button class="companion potato-companion" id="potatoCompanion" type="button" aria-label="Tap Potato, representing me">
+    <img src="potato-me.png" alt="Potato, representing me, with Kuromi at Christmas"><span>ME · POTATO</span>
+  </button>
+  <button class="companion kuromi-companion" id="kuromiCompanion" type="button" aria-label="Tap Kuromi for a little sparkle">
+    <img src="kuromi-christmas.png" alt="Kuromi Christmas character"><span>KUROMI</span>
+  </button>
+</div>
+<div class="memory-modal" id="memoryModal" role="dialog" aria-modal="true" aria-label="Memory photo viewer">
+  <button class="modal-close" id="modalClose" type="button" aria-label="Close photo">×</button>
+  <img id="modalImage" src="" alt="Expanded memory photo"><p id="modalCaption"></p>
+</div>
+
+<button class="love-note-trigger" id="loveNoteTrigger" type="button" aria-label="Open a little love note">♡ <span>A little note for you</span></button>
+<div class="love-note-toast" id="loveNoteToast" role="status" aria-live="polite" aria-atomic="true">
+  <button type="button" id="loveNoteClose" aria-label="Close love note">×</button>
+  <span class="love-note-stamp">A NOTE FROM YOUR POTATO · JUST FOR YOU</span>
+  <p id="loveNoteText">If I could pause one moment, it would be one where you're smiling beside me. ♡</p>
+  <small>Tap the heart whenever you need a little reminder. ♡</small>
+</div>
+<footer><span>LOVEeeEY.EXE</span><b>♡</b><span>CHRISTMAS EDITION</span></footer>
+<script src="script.js"></script>
+</body>
+</html>
